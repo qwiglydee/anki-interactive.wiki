@@ -25,6 +25,14 @@ The package is intended to enable creating various types of exercises commonly f
 * [[Completion|uc-complete]] - completing sentences with one of listed options
 * [[Ordering|uc-ordering]] - putting words in proper order
 
+## Models
+
+* [[InteractiveBase|model-base]]
+* [[InteractiveChoice|model-choice]]
+* [[InteractiveCloze|model-cloze]]
+* [[InteractiveComplete|model-compete]]
+* [[InteractiveOrder|model-order]]
+
 ## Fields
 
 * [[Header|field-header]]
