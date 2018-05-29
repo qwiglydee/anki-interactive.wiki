@@ -1,20 +1,20 @@
 # InteractiveAnki 
 
-This is about a set of card templates (models) with features to interactively enter answers in various ways and then receive visual feedback. 
+This is about a set of card templates (models) with features to interactively enter answers and then receive visual feedback. 
 
-The package is intended to enable creating various types of exercises commonly found in language courses.
+The package is intended to enable creating various types of exercises commonly found in many language courses.
 
 ## General workflow
 
 ![workflow screenshots](https://github.com/qwiglydee/anki-interactive/blob/master/screenshots/overview.png) 
 
 1. On the front side of a card you see some sort of question, just as usual. (But it looks so neat that you can't resist touching it. :blush:)
-2. You touch it here and there, typeing your answer or select it from choices in one of supported way, and then submit your answer.
+2. You touch it here and there, typing your answer or entering it in one of the supported ways, and then submit your answer.
 3. On the back side you see ground truth with highlights:
     * if you answer correctly, you see it green
     * if you answer incorrectly, you see correct answer in yellow-ish
     * if you skip entering answer, you just see the correct answers without special highlights
-4. You can click yellow highlight to compare correct answer with yours.
+4. You can click yellow highlight to see what you typed and compare.
 
 ## Use cases
 
