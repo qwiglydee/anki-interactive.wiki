@@ -1,6 +1,6 @@
 # Completion card
 
-This is exercise of kind "complete the sentence". Basically, it is the same as [[cloze with choices|uc-cloze-choices]], but the insertions are long and displayed as menu.
+This is exercise of kind "complete the sentence". Basically, it is the same as [[cloze with choices|uc-cloze-choices]], but the insertions are long and rendered as a menu.
 
 ![](https://github.com/qwiglydee/anki-interactive/blob/master/screenshots/compl.png)
 
