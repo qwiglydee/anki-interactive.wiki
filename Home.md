@@ -4,7 +4,7 @@ This is about a set of card templates (models) with features to interactively en
 
 The package is intended to enable creating various types of exercises commonly found in many language courses.
 
-The features are: typinganser in input field, typing missing words right inside a text, selecting words or answers from list, placing words in order.
+The features are: typing answer in input field, typing missing words right inside a text, selecting words or answers from list of options, placing words in proper order.
 
 ## General workflow
 
