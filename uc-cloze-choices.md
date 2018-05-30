@@ -16,4 +16,4 @@ The card is created from the same [[InteractiveCloze|model-cloze]] model as [[no
 
 To provide choices put them into [[Words|field-words]] field separated by `|`. To make words editable add `~` into cloze markup in text, either with placeholder or without it: `the {{c1::active::~}} recall`.
 
-If you have several clozes in a note, either with the same or different numbers - the list of words is the same for all of them.
+When you have several clozes in the text (either with the same or different numbers for separate cards) - the list of words is the same for all of them.
