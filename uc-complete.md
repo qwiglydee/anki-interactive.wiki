@@ -15,3 +15,5 @@ Back side shows full text as usual.
 The card is created from [[InteractiveComplete|model-complete]] model. Text and missing fragments are formatted in [[Text|field-text]] field the same way as for [[normal cloze|uc-cloze-type]].
 
 Put the choices into [[Choices|field-choices]] field, separated with `|`.
+
+When you have several clozes in the text (either with the same or different numbers for separate cards) - the list of choices is the same for all of them.
