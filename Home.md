@@ -32,7 +32,7 @@ The features are: typinganser in input field, typing missing words right inside 
 * [[InteractiveBase|model-base]]
 * [[InteractiveChoice|model-choice]]
 * [[InteractiveCloze|model-cloze]]
-* [[InteractiveComplete|model-compete]]
+* [[InteractiveComplete|model-complete]]
 * [[InteractiveOrder|model-order]]
 
 ## Fields
