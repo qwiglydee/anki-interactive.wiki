@@ -11,7 +11,7 @@ The features are: typing answer in input field, typing missing words right insid
 ![workflow screenshots](https://github.com/qwiglydee/anki-interactive/blob/master/screenshots/overview.png) 
 
 1. On the front side of a card you see some sort of question, just as usual. (But it looks so neat that you can't resist touching it. :blush:)
-2 You touch a cloze to activate, and then it becomes editable and some other interactive stuff like choices or chips may appear. You type in your answer, or using stuff to enter it, and then submit your answer.
+2. You touch a cloze to activate, and then it becomes editable and some other interactive stuff like choices or chips may appear. You type in your answer, or using stuff to enter it, and then submit your answer.
 3. On the back side you see ground truth with highlights:
     * if you answer correctly, you see it green
     * if you answer incorrectly, you see correct answer in yellow-ish
